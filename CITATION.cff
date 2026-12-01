@@ -1,0 +1,155 @@
+cff-version: 1.2.0
+title: Research Publications and Practitioner Guides
+message: >-
+  If you cite a paper from this repository, please use that paper's Zenodo DOI
+  listed in the README and in the references below.
+type: software
+authors:
+  - family-names: Yellanki
+    given-names: Saikrishna
+    orcid: https://orcid.org/0009-0006-6933-6671
+license: CC-BY-4.0
+repository-code: https://github.com/saiyellanki/Research-publications
+url: https://saiyellanki.github.io/sai-agent/
+date-released: "2026-11-30"
+references:
+  - type: report
+    title: "Cybersecurity Control: Every InfoSec Domain Mapped to NIST CSF 2.0"
+    authors:
+      - family-names: Yellanki
+        given-names: Saikrishna
+        orcid: https://orcid.org/0009-0006-6933-6671
+    doi: 10.5281/zenodo.24702340
+    url: https://doi.org/10.5281/zenodo.24702340
+    year: 2026
+    month: 11
+    publisher:
+      name: Zenodo
+    version: "1.0"
+    license: CC-BY-4.0
+  - type: report
+    title: "One Control Set, Many Regimes: A Practitioner's Map of U.S. Cybersecurity Law, Incident Clocks and NIST CSF 2.0 Crosswalks, Sector by Sector"
+    authors:
+      - family-names: Yellanki
+        given-names: Saikrishna
+        orcid: https://orcid.org/0009-0006-6933-6671
+    doi: 10.5281/zenodo.24699406
+    url: https://doi.org/10.5281/zenodo.24699406
+    year: 2026
+    month: 11
+    publisher:
+      name: Zenodo
+    version: "1.0"
+    license: CC-BY-4.0
+  - type: report
+    title: "Areas of Information Security in the AI Age: Programs, Roles, Skills, Technologies, and Industry Compliance"
+    authors:
+      - family-names: Yellanki
+        given-names: Saikrishna
+        orcid: https://orcid.org/0009-0006-6933-6671
+    doi: 10.5281/zenodo.24699329
+    url: https://doi.org/10.5281/zenodo.24699329
+    year: 2026
+    month: 11
+    publisher:
+      name: Zenodo
+    version: "1.0"
+    license: CC-BY-4.0
+  - type: report
+    title: "Security by Design Principles Revisited for the Age of AI"
+    authors:
+      - family-names: Yellanki
+        given-names: Saikrishna
+        orcid: https://orcid.org/0009-0006-6933-6671
+    doi: 10.5281/zenodo.24698859
+    url: https://doi.org/10.5281/zenodo.24698859
+    year: 2026
+    month: 11
+    publisher:
+      name: Zenodo
+    version: "1.0"
+    license: CC-BY-4.0
+  - type: report
+    title: "Privacy by Design Principles Revisited for the Age of AI"
+    authors:
+      - family-names: Yellanki
+        given-names: Saikrishna
+        orcid: https://orcid.org/0009-0006-6933-6671
+    doi: 10.5281/zenodo.24698964
+    url: https://doi.org/10.5281/zenodo.24698964
+    year: 2026
+    month: 11
+    publisher:
+      name: Zenodo
+    version: "1.0"
+    license: CC-BY-4.0
+  - type: report
+    title: "How Cybersecurity Has Changed Since ChatGPT: Adversaries, Threats, Capabilities, and Roles (2022–2026)"
+    authors:
+      - family-names: Yellanki
+        given-names: Saikrishna
+        orcid: https://orcid.org/0009-0006-6933-6671
+    doi: 10.5281/zenodo.24698923
+    url: https://doi.org/10.5281/zenodo.24698923
+    year: 2026
+    month: 11
+    publisher:
+      name: Zenodo
+    version: "1.0"
+    license: CC-BY-4.0
+  - type: report
+    title: "IT Roles of the Near Future: How Traditional Tech Careers Are Changing in the AI Era, and How Students and New Grads Can Stand Out and Get Hired"
+    authors:
+      - family-names: Yellanki
+        given-names: Saikrishna
+        orcid: https://orcid.org/0009-0006-6933-6671
+    doi: 10.5281/zenodo.24699032
+    url: https://doi.org/10.5281/zenodo.24699032
+    year: 2026
+    month: 11
+    publisher:
+      name: Zenodo
+    version: "1.0"
+    license: CC-BY-4.0
+  - type: report
+    title: "How to Leverage Privacy-Focused Tools to Protect Yourself: A Plain-Language White Paper and Tiered Toolkit for Everyday Internet Users"
+    authors:
+      - family-names: Yellanki
+        given-names: Saikrishna
+        orcid: https://orcid.org/0009-0006-6933-6671
+    doi: 10.5281/zenodo.24698803
+    url: https://doi.org/10.5281/zenodo.24698803
+    year: 2026
+    month: 11
+    publisher:
+      name: Zenodo
+    version: "1.0"
+    license: CC-BY-4.0
+  - type: report
+    title: "Thinking Tools for Work and Life: Twelve Mental Models, How They Fit Together, and How to Practice Them"
+    authors:
+      - family-names: Yellanki
+        given-names: Saikrishna
+        orcid: https://orcid.org/0009-0006-6933-6671
+    doi: 10.5281/zenodo.24699129
+    url: https://doi.org/10.5281/zenodo.24699129
+    year: 2026
+    month: 11
+    publisher:
+      name: Zenodo
+    version: "1.0"
+    license: CC-BY-4.0
+  - type: report
+    title: "Count the Wins: Gratitude, Celebration, and Perspective as Everyday Practices"
+    authors:
+      - family-names: Yellanki
+        given-names: Saikrishna
+        orcid: https://orcid.org/0009-0006-6933-6671
+    doi: 10.5281/zenodo.24699204
+    url: https://doi.org/10.5281/zenodo.24699204
+    year: 2026
+    month: 11
+    publisher:
+      name: Zenodo
+    version: "1.0"
+    license: CC-BY-4.0
