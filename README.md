@@ -1,5 +1,7 @@
 # Publications & Practitioner Guides — Saikrishna Yellanki
 
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--6933--6671-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0006-6933-6671) [![LinkedIn](https://img.shields.io/badge/LinkedIn-hellosai-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/hellosai) [![Website](https://img.shields.io/badge/Website-saiyellanki.github.io-555555)](https://saiyellanki.github.io/sai-agent/)
+
 A collection of open-access practitioner papers, regulatory crosswalks, AI security frameworks, and personal development guides published on [Zenodo](https://zenodo.org) (November 2026) under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license.
 
 > **Note on DOIs:** Where available, **Latest Version** badges use Zenodo's Concept DOI (which automatically resolves to the newest version if updated), while **v1.0** links point permanently to the initial November 30, 2026 release.
@@ -46,4 +48,4 @@ A collection of open-access practitioner papers, regulatory crosswalks, AI secur
 
 ## 📄 Citation
 
-To cite any work in this repository, please use the specific Zenodo DOI provided in the tables above. All works are authored by **Saikrishna Yellanki** (2026) and archived via Zenodo.
+To cite any work in this repository, please use the specific Zenodo DOI provided in the tables above. A machine-readable citation for this collection is in [`CITATION.cff`](./CITATION.cff). All works are authored by **Saikrishna Yellanki** (2026) and archived via Zenodo.
