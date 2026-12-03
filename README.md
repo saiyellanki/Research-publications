@@ -2,9 +2,9 @@
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--6933--6671-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0006-6933-6671) [![LinkedIn](https://img.shields.io/badge/LinkedIn-hellosai-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/hellosai) [![Website](https://img.shields.io/badge/Website-saiyellanki.github.io-555555)](https://saiyellanki.github.io/sai-agent/)
 
-A collection of open-access practitioner papers, regulatory crosswalks, AI security frameworks, and personal development guides published on [Zenodo](https://zenodo.org) (November 2026) under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license.
+Eleven open-access practitioner papers, regulatory crosswalks, AI security frameworks, and personal development guides published on [Zenodo](https://zenodo.org) (November–December 2026) under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license.
 
-> **Note on DOIs:** Where available, **Latest Version** badges use Zenodo's Concept DOI (which automatically resolves to the newest version if updated), while **v1.0** links point permanently to the initial November 30, 2026 release.
+> **Note on DOIs:** Where available, **Latest Version** badges use Zenodo's Concept DOI (which automatically resolves to the newest version if updated), while **v1.0** links point permanently to that version's release (30 November 2026, or 3 December 2026 for *Adopting Better Cryptography*).
 
 ---
 
@@ -14,6 +14,7 @@ A collection of open-access practitioner papers, regulatory crosswalks, AI secur
 | :--- | :--- | :--- |
 | [**Cybersecurity Control: Every InfoSec Domain Mapped to NIST CSF 2.0**](https://doi.org/10.5281/zenodo.24702340) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24702340.svg)](https://doi.org/10.5281/zenodo.24702340) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24702339.svg)](https://doi.org/10.5281/zenodo.24702339) |
 | [**One Control Set, Many Regimes: A Practitioner's Map of U.S. Cybersecurity Law, Incident Clocks and NIST CSF 2.0 Crosswalks, Sector by Sector**](https://doi.org/10.5281/zenodo.24699406) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24699406.svg)](https://doi.org/10.5281/zenodo.24699406) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24699405.svg)](https://doi.org/10.5281/zenodo.24699405) |
+| [**Adopting Better Cryptography: A Practical Guide for Organizations**](https://doi.org/10.5281/zenodo.24792069) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24792069.svg)](https://doi.org/10.5281/zenodo.24792069) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24792068.svg)](https://doi.org/10.5281/zenodo.24792068) |
 
 ---
 
@@ -48,4 +49,4 @@ A collection of open-access practitioner papers, regulatory crosswalks, AI secur
 
 ## 📄 Citation
 
-To cite any work in this repository, please use the specific Zenodo DOI provided in the tables above. A machine-readable citation for this collection is in [`CITATION.cff`](./CITATION.cff). All works are authored by **Saikrishna Yellanki** (2026) and archived via Zenodo.
+To cite any work in this repository, please use the specific Zenodo DOI provided in the tables above. A machine-readable citation for this collection is in [`CITATION.cff`](./CITATION.cff). All eleven works are authored by **Saikrishna Yellanki** (2026) and archived via Zenodo.
