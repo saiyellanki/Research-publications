@@ -11,7 +11,7 @@ authors:
 license: CC-BY-4.0
 repository-code: https://github.com/saiyellanki/Research-publications
 url: https://saiyellanki.github.io/sai-agent/
-date-released: "2026-11-30"
+date-released: "2026-12-31"
 references:
   - type: report
     title: "Cybersecurity Control: Every InfoSec Domain Mapped to NIST CSF 2.0"
@@ -49,6 +49,62 @@ references:
         orcid: https://orcid.org/0009-0006-6933-6671
     doi: 10.5281/zenodo.24792069
     url: https://doi.org/10.5281/zenodo.24792069
+    year: 2026
+    month: 12
+    publisher:
+      name: Zenodo
+    version: "1.0"
+    license: CC-BY-4.0
+  - type: report
+    title: "The Year 2038 Horizon: Pre-2038 Exposure, Supply-Chain Blind Spots, and an Enterprise Migration Roadmap"
+    authors:
+      - family-names: Yellanki
+        given-names: Saikrishna
+        orcid: https://orcid.org/0009-0006-6933-6671
+    doi: 10.5281/zenodo.25471101
+    url: https://doi.org/10.5281/zenodo.25471101
+    year: 2026
+    month: 12
+    publisher:
+      name: Zenodo
+    version: "1.0"
+    license: CC-BY-4.0
+  - type: report
+    title: "The 47-Day Certificate Cliff: Enterprise Readiness for Shrinking Public TLS Lifetimes (2026–2029)"
+    authors:
+      - family-names: Yellanki
+        given-names: Saikrishna
+        orcid: https://orcid.org/0009-0006-6933-6671
+    doi: 10.5281/zenodo.25721360
+    url: https://doi.org/10.5281/zenodo.25721360
+    year: 2026
+    month: 12
+    publisher:
+      name: Zenodo
+    version: "1.0"
+    license: CC-BY-4.0
+  - type: report
+    title: "The OSI Model for Cybersecurity Practitioners: Mapping Layers 1–7 to Threats, Defensive Solutions, and NIST Controls"
+    authors:
+      - family-names: Yellanki
+        given-names: Saikrishna
+        orcid: https://orcid.org/0009-0006-6933-6671
+    doi: 10.5281/zenodo.25828407
+    url: https://doi.org/10.5281/zenodo.25828407
+    year: 2026
+    month: 12
+    publisher:
+      name: Zenodo
+    version: "1.0"
+    license: CC-BY-4.0
+  - type: report
+    title: "The TCP/IP Model in Modern Cybersecurity & Zero Trust: Practical Layer Mapping, Cloud Defense, and NIST Alignment"
+    authors:
+      - family-names: Yellanki
+        given-names: Saikrishna
+        orcid: https://orcid.org/0009-0006-6933-6671
+    doi: 10.5281/zenodo.25828486
+    url: https://doi.org/10.5281/zenodo.25828486
     year: 2026
     month: 12
     publisher:
@@ -112,6 +168,20 @@ references:
     version: "1.0"
     license: CC-BY-4.0
   - type: report
+    title: "Securing AI Agents in a Post-Quantum World: A Practical Architecture, Lab, and Assurance Guide to Post-Quantum Cryptography and Agentic AI Security"
+    authors:
+      - family-names: Yellanki
+        given-names: Saikrishna
+        orcid: https://orcid.org/0009-0006-6933-6671
+    doi: 10.5281/zenodo.25456772
+    url: https://doi.org/10.5281/zenodo.25456772
+    year: 2026
+    month: 12
+    publisher:
+      name: Zenodo
+    version: "1.0"
+    license: CC-BY-4.0
+  - type: report
     title: "IT Roles of the Near Future: How Traditional Tech Careers Are Changing in the AI Era, and How Students and New Grads Can Stand Out and Get Hired"
     authors:
       - family-names: Yellanki
@@ -135,6 +205,20 @@ references:
     url: https://doi.org/10.5281/zenodo.24698803
     year: 2026
     month: 11
+    publisher:
+      name: Zenodo
+    version: "1.0"
+    license: CC-BY-4.0
+  - type: report
+    title: "Choosing a Cybersecurity Degree in the US and Canada: A Practical Handbook for High School and Degree Graduates"
+    authors:
+      - family-names: Yellanki
+        given-names: Saikrishna
+        orcid: https://orcid.org/0009-0006-6933-6671
+    doi: 10.5281/zenodo.25828672
+    url: https://doi.org/10.5281/zenodo.25828672
+    year: 2026
+    month: 12
     publisher:
       name: Zenodo
     version: "1.0"
